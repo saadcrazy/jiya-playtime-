@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -9,238 +9,277 @@
 </head>
 <body>
 
-<!-- NAVBAR -->
+<!-- ══════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════ -->
 <nav class="navbar" id="navbar">
   <div class="nav-brand">🎪 Jiya<span>Fun</span>Zone</div>
   <div class="nav-links" id="navLinks">
-    <a href="#home">🏠 Home</a>
-    <a href="#quote-zone">💬 Quotes</a>
-    <a href="#tasks">✅ Tasks</a>
-    <a href="#games">🎮 Games</a>
-    <a href="#scoreboard">🏆 Scores</a>
-    <a href="#mood">😊 Mood</a>
+    <a href="#home"       class="nav-a">🏠 Home</a>
+    <a href="#quotes"     class="nav-a">💬 Quotes</a>
+    <a href="#tasks"      class="nav-a">✅ Tasks</a>
+    <a href="#games"      class="nav-a">🎮 Games</a>
+    <a href="#scoreboard" class="nav-a">🏆 Scores</a>
+    <a href="#mood"       class="nav-a">😊 Mood</a>
   </div>
-  <button class="hamburger" id="ham">☰</button>
+  <button class="night-toggle" id="nightToggle" title="Toggle Night Mode">🌙</button>
+  <button class="hamburger" id="ham" aria-label="Menu">☰</button>
 </nav>
 
-<!-- HERO -->
+<!-- ══════════════════════════════════════
+     HERO
+══════════════════════════════════════ -->
 <section class="hero" id="home">
-  <div class="hero-bg-blobs">
-    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="hero-blobs">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
   </div>
-  <div class="floaties">
-    <span class="f f1">🎈</span><span class="f f2">⭐</span><span class="f f3">🎉</span>
-    <span class="f f4">🌈</span><span class="f f5">🦄</span><span class="f f6">🎊</span>
-    <span class="f f7">🍭</span><span class="f f8">🎨</span>
+  <div class="floaties" aria-hidden="true">
+    <span class="fi f1">🎈</span><span class="fi f2">⭐</span>
+    <span class="fi f3">🎉</span><span class="fi f4">🌈</span>
+    <span class="fi f5">🦄</span><span class="fi f6">🎊</span>
+    <span class="fi f7">🍭</span><span class="fi f8">🎨</span>
   </div>
-  <div class="hero-content">
-    <div class="hero-chip">✨ Your Daily Dose of Fun!</div>
-    <h1>Welcome to<br><span class="wobble-text">Jiya Fun Zone!</span></h1>
-    <p>Play games · Crush daily tasks · Get inspired · Top the leaderboard 🚀</p>
-    <div class="hero-ctas">
-      <a href="#games" class="btn primary">Play Games 🎮</a>
-      <a href="#tasks" class="btn ghost">Daily Tasks 📋</a>
+  <div class="hero-body">
+    <div class="hero-chip reveal-chip">✨ Your Daily Dose of Fun!</div>
+    <h1 class="hero-h1 reveal-h1">Welcome to<br><span class="wobble">Jiya Fun Zone!</span></h1>
+    <p class="hero-p reveal-p">Play games · Crush daily tasks · Get inspired · Top the leaderboard 🚀</p>
+    <div class="hero-btns reveal-btns">
+      <a href="#games" class="btn primary ripple">Play Games 🎮</a>
+      <a href="#tasks" class="btn ghost ripple">Daily Tasks 📋</a>
     </div>
-    <div class="hero-counters">
-      <div class="hc"><span id="hcGames">5</span> Games</div>
-      <div class="hc-div"></div>
-      <div class="hc"><span id="hcTasks">8</span> Daily Tasks</div>
-      <div class="hc-div"></div>
-      <div class="hc"><span id="hcQuotes">50+</span> Quotes</div>
+    <div class="hero-stats reveal-stats">
+      <div class="hstat"><span class="hstat-n">5</span><span class="hstat-l">Games</span></div>
+      <div class="hstat-sep"></div>
+      <div class="hstat"><span class="hstat-n">8</span><span class="hstat-l">Daily Tasks</span></div>
+      <div class="hstat-sep"></div>
+      <div class="hstat"><span class="hstat-n">50+</span><span class="hstat-l">Quotes</span></div>
     </div>
   </div>
-  <div class="hero-wave"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80Z" fill="var(--bg)"/></svg></div>
+  <div class="hero-wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
+      <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80Z"/>
+    </svg>
+  </div>
 </section>
 
-<!-- QUOTES -->
-<section class="section" id="quote-zone">
-  <div class="sec-header">
-    <div class="sec-chip">💬 Quotes</div>
+<!-- ══════════════════════════════════════
+     QUOTES
+══════════════════════════════════════ -->
+<section class="page-section" id="quotes">
+  <div class="sec-head">
+    <span class="sec-tag">💬 Quotes</span>
     <h2>Quote of the Moment</h2>
-    <p>New spark every click ✨</p>
+    <p>Hit refresh for a new spark ✨</p>
   </div>
-  <div class="quote-cats">
-    <button class="cat active" data-cat="all">All ✨</button>
-    <button class="cat" data-cat="motivation">💪 Motivation</button>
-    <button class="cat" data-cat="funny">😂 Funny</button>
-    <button class="cat" data-cat="wisdom">🦉 Wisdom</button>
-    <button class="cat" data-cat="friendship">👯 Friends</button>
+
+  <div class="quote-cats" id="quoteCats">
+    <button class="qcat active" data-cat="all">All ✨</button>
+    <button class="qcat" data-cat="motivation">💪 Motivation</button>
+    <button class="qcat" data-cat="funny">😂 Funny</button>
+    <button class="qcat" data-cat="wisdom">🦉 Wisdom</button>
+    <button class="qcat" data-cat="friendship">👯 Friends</button>
   </div>
-  <div class="quote-card">
-    <div class="q-mark">"</div>
-    <p class="q-text" id="qText">Click New Quote to get started!</p>
+
+  <div class="quote-card" id="quoteCard">
+    <div class="qbig-mark">"</div>
+    <p class="q-text" id="qText">Click "New Quote" to get your first quote!</p>
     <div class="q-author" id="qAuthor">— Jiya Fun Zone</div>
     <div class="q-emoji" id="qEmoji">🌟</div>
   </div>
+
   <div class="quote-actions">
-    <button class="btn primary" id="newQBtn">New Quote 🔀</button>
-    <button class="btn soft" id="copyQBtn">Copy 📋</button>
-    <button class="btn soft" id="likeQBtn">❤️ <span id="likeCnt">0</span></button>
-    <button class="btn soft" id="shareQBtn">Share 🔗</button>
+    <button class="btn primary ripple" id="btnNewQuote">New Quote 🔀</button>
+    <button class="btn soft ripple"    id="btnCopyQuote">Copy 📋</button>
+    <button class="btn soft ripple"    id="btnLikeQuote">❤️ <span id="likeCnt">0</span></button>
+    <button class="btn soft ripple"    id="btnShareQuote">Share 🔗</button>
   </div>
 </section>
 
-<!-- DAILY TASKS -->
-<section class="section tasks-section" id="tasks">
-  <div class="sec-header">
-    <div class="sec-chip">✅ Daily Tasks</div>
+<!-- ══════════════════════════════════════
+     DAILY TASKS
+══════════════════════════════════════ -->
+<section class="page-section tasks-bg" id="tasks">
+  <div class="sec-head">
+    <span class="sec-tag">✅ Daily Tasks</span>
     <h2>Today's Fun Challenges</h2>
     <p>Complete tasks · Earn XP · Level up! 🌟</p>
   </div>
+
   <div class="xp-panel">
     <div class="xp-top">
       <span class="xp-name" id="xpName">Friend</span>
-      <span class="xp-level" id="xpLevel">⭐ Beginner</span>
+      <span class="xp-badge" id="xpBadge">⭐ Beginner</span>
     </div>
-    <div class="xp-track"><div class="xp-fill" id="xpFill" style="width:0%"></div></div>
-    <div class="xp-nums"><span id="xpVal">0</span> / <span id="xpMax">100</span> XP</div>
+    <div class="xp-track"><div class="xp-fill" id="xpFill"></div></div>
+    <div class="xp-label"><span id="xpCur">0</span> / <span id="xpNext">100</span> XP</div>
   </div>
-  <div class="tasks-grid" id="tasksGrid"></div>
+
+  <div class="tasks-grid" id="tasksGrid"><!-- JS renders --></div>
+
   <div class="tasks-foot">
-    <span id="tasksDate" class="tasks-date"></span>
-    <button class="btn soft" id="resetTasksBtn">🔄 Reset All</button>
+    <span class="tasks-date" id="tasksDate"></span>
+    <button class="btn soft ripple" id="btnResetTasks">🔄 Reset All</button>
   </div>
 </section>
 
-<!-- GAMES -->
-<section class="section games-section" id="games">
-  <div class="sec-header">
-    <div class="sec-chip">🎮 Mini Games</div>
+<!-- ══════════════════════════════════════
+     GAMES
+══════════════════════════════════════ -->
+<section class="page-section" id="games">
+  <div class="sec-head">
+    <span class="sec-tag">🎮 Mini Games</span>
     <h2>Pick a Game!</h2>
     <p>Beat your high score every day 🏆</p>
   </div>
-  <div class="game-tabs">
-    <button class="gtab active" data-g="memory">🃏 Memory</button>
-    <button class="gtab" data-g="whack">🔨 Whack!</button>
-    <button class="gtab" data-g="trivia">🧠 Trivia</button>
-    <button class="gtab" data-g="ttt">❌⭕ Tic Tac</button>
-    <button class="gtab" data-g="reaction">⚡ Reaction</button>
+
+  <!-- Game Tab Buttons -->
+  <div class="game-tabs" id="gameTabs">
+    <button class="gtab active" data-game="memory">🃏 Memory</button>
+    <button class="gtab" data-game="whack">🔨 Whack!</button>
+    <button class="gtab" data-game="trivia">🧠 Trivia</button>
+    <button class="gtab" data-game="ttt">❌⭕ Tic Tac</button>
+    <button class="gtab" data-game="reaction">⚡ Reaction</button>
   </div>
 
-  <!-- MEMORY -->
-  <div class="gpanel active" id="game-memory">
+  <!-- ── MEMORY ── -->
+  <div class="gpanel active" id="gpanel-memory">
     <div class="ghud">
-      <div class="gh">🃏 Pairs <span id="mPairs">0</span>/8</div>
-      <div class="gh">⏱ <span id="mTime">0</span>s</div>
-      <div class="gh">🔄 <span id="mMoves">0</span> moves</div>
-      <div class="gh">🏆 Best: <span id="mBest">—</span></div>
+      <div class="gh">🃏 Pairs <b id="mPairs">0</b>/8</div>
+      <div class="gh">⏱ <b id="mTime">0</b>s</div>
+      <div class="gh">🔄 <b id="mMoves">0</b> moves</div>
+      <div class="gh">🏆 Best: <b id="mBest">—</b></div>
     </div>
     <div class="mem-grid" id="memGrid"></div>
-    <button class="btn primary" id="memStart">Start Memory 🃏</button>
+    <button class="btn primary ripple" id="btnMemStart">Start Memory 🃏</button>
   </div>
 
-  <!-- WHACK A MOLE -->
-  <div class="gpanel" id="game-whack">
+  <!-- ── WHACK A MOLE ── -->
+  <div class="gpanel" id="gpanel-whack">
     <div class="ghud">
-      <div class="gh">🎯 Score <span id="wScore">0</span></div>
-      <div class="gh">⏱ <span id="wTime">30</span>s</div>
-      <div class="gh">🔥 Combo <span id="wCombo">x1</span></div>
-      <div class="gh">🏆 Best: <span id="wBest">—</span></div>
+      <div class="gh">🎯 Score <b id="wScore">0</b></div>
+      <div class="gh">⏱ <b id="wTime">30</b>s</div>
+      <div class="gh">🔥 Combo <b id="wCombo">x1</b></div>
+      <div class="gh">🏆 Best: <b id="wBest">—</b></div>
     </div>
     <div class="mole-grid" id="moleGrid"></div>
-    <button class="btn primary" id="whackStart">Start Whacking! 🔨</button>
+    <button class="btn primary ripple" id="btnWhackStart">Start Whacking! 🔨</button>
   </div>
 
-  <!-- TRIVIA -->
-  <div class="gpanel" id="game-trivia">
+  <!-- ── TRIVIA ── -->
+  <div class="gpanel" id="gpanel-trivia">
     <div class="ghud">
-      <div class="gh">Q <span id="tQ">0</span>/10</div>
-      <div class="gh">⭐ <span id="tScore">0</span></div>
-      <div class="gh">⏱ <span id="tTimer">15</span>s</div>
-      <div class="gh">🏆 Best: <span id="tBest">—</span></div>
+      <div class="gh">Q <b id="tQ">0</b>/10</div>
+      <div class="gh">⭐ Score <b id="tScore">0</b></div>
+      <div class="gh">⏱ <b id="tTimer">15</b>s</div>
+      <div class="gh">🏆 Best: <b id="tBest">—</b></div>
     </div>
-    <div class="trivia-prog-wrap"><div class="trivia-prog" id="triviaProg" style="width:0%"></div></div>
+    <div class="trivia-prog-wrap"><div class="trivia-prog" id="triviaProg"></div></div>
     <div class="trivia-card" id="triviaCard">
       <p class="tq-text" id="tqText">Press Start to begin the Quiz! 🧠</p>
       <div class="tq-opts" id="tqOpts"></div>
     </div>
-    <button class="btn primary" id="triviaStart">Start Quiz 🧠</button>
+    <button class="btn primary ripple" id="btnTriviaStart">Start Quiz 🧠</button>
   </div>
 
-  <!-- TIC TAC TOE -->
-  <div class="gpanel" id="game-ttt">
+  <!-- ── TIC TAC TOE ── -->
+  <div class="gpanel" id="gpanel-ttt">
     <div class="ttt-info">
       <div class="ttt-p px">❌ You</div>
-      <div class="ttt-status" id="tttStatus">Your Turn!</div>
+      <div class="ttt-status" id="tttStatus">Press New Game!</div>
       <div class="ttt-p po">⭕ Bot</div>
     </div>
-    <div class="ttt-board" id="tttBoard"></div>
+    <div class="ttt-board" id="tttBoard"><!-- JS renders --></div>
     <div class="ttt-scores">
       <span>❌ <b id="tttXW">0</b></span>
       <span>🤝 <b id="tttD">0</b></span>
       <span>⭕ <b id="tttOW">0</b></span>
     </div>
-    <button class="btn primary" id="tttReset">New Game 🔄</button>
+    <button class="btn primary ripple" id="btnTTTReset">New Game 🔄</button>
   </div>
 
-  <!-- REACTION -->
-  <div class="gpanel" id="game-reaction">
+  <!-- ── REACTION ── -->
+  <div class="gpanel" id="gpanel-reaction">
     <div class="ghud">
       <div class="gh">Last: <b id="rLast">—</b></div>
       <div class="gh">Best: <b id="rBest">—</b></div>
       <div class="gh">Avg: <b id="rAvg">—</b></div>
     </div>
-    <div class="reaction-box" id="reactionBox" style="background:var(--card)">
-      <div class="reaction-msg" id="rMsg">👆 Click START</div>
+    <div class="reaction-box idle" id="reactionBox">
+      <div class="reaction-emoji" id="rEmoji">👆</div>
+      <div class="reaction-msg" id="rMsg">Click START below</div>
       <div class="reaction-sub" id="rSub">Test your reaction speed!</div>
     </div>
-    <button class="btn primary" id="rStart">Start ⚡</button>
+    <button class="btn primary ripple" id="btnRStart">Start ⚡</button>
   </div>
 </section>
 
-<!-- SCOREBOARD -->
-<section class="section score-section" id="scoreboard">
-  <div class="sec-header">
-    <div class="sec-chip">🏆 Scoreboard</div>
+<!-- ══════════════════════════════════════
+     SCOREBOARD
+══════════════════════════════════════ -->
+<section class="page-section" id="scoreboard">
+  <div class="sec-head">
+    <span class="sec-tag">🏆 Scoreboard</span>
     <h2>Your Best Scores</h2>
-    <p>Saved locally on this device</p>
+    <p>Saved right here on this device 💾</p>
   </div>
+
   <div class="name-row">
-    <input id="pNameIn" placeholder="Your name..." maxlength="16"/>
-    <button class="btn primary" id="setNameBtn">Save Name 💾</button>
+    <input id="pNameInput" placeholder="Enter your name..." maxlength="16" autocomplete="off"/>
+    <button class="btn primary ripple" id="btnSetName">Save Name 💾</button>
   </div>
-  <div class="score-tabs">
-    <button class="stab active" data-sb="memory">🃏 Memory</button>
-    <button class="stab" data-sb="whack">🔨 Whack</button>
-    <button class="stab" data-sb="trivia">🧠 Trivia</button>
-    <button class="stab" data-sb="reaction">⚡ Reaction</button>
+
+  <div class="score-tabs" id="scoreTabs">
+    <button class="stab active" data-board="memory">🃏 Memory</button>
+    <button class="stab" data-board="whack">🔨 Whack</button>
+    <button class="stab" data-board="trivia">🧠 Trivia</button>
+    <button class="stab" data-board="reaction">⚡ Reaction</button>
   </div>
-  <div class="board" id="board"></div>
-  <button class="btn danger" id="clearScores">🗑️ Clear All Scores</button>
+
+  <div class="board-wrap" id="boardWrap"><!-- JS renders --></div>
+  <button class="btn danger ripple" id="btnClearScores">🗑️ Clear All Scores</button>
 </section>
 
-<!-- MOOD -->
-<section class="section mood-section" id="mood">
-  <div class="sec-header">
-    <div class="sec-chip">😊 Vibe Check</div>
+<!-- ══════════════════════════════════════
+     MOOD
+══════════════════════════════════════ -->
+<section class="page-section" id="mood">
+  <div class="sec-head">
+    <span class="sec-tag">😊 Vibe Check</span>
     <h2>How Are You Feeling?</h2>
-    <p>Pick your mood, get a matching vibe + activity!</p>
+    <p>Pick your mood, get a personalized vibe + activities!</p>
   </div>
+
   <div class="mood-grid">
-    <button class="mood" data-m="happy">😄 Happy</button>
-    <button class="mood" data-m="bored">😒 Bored</button>
-    <button class="mood" data-m="hyper">🤪 Hyper</button>
-    <button class="mood" data-m="chill">😌 Chill</button>
-    <button class="mood" data-m="tired">😴 Tired</button>
-    <button class="mood" data-m="creative">🎨 Creative</button>
+    <button class="mood-btn ripple" data-mood="happy">😄 Happy</button>
+    <button class="mood-btn ripple" data-mood="bored">😒 Bored</button>
+    <button class="mood-btn ripple" data-mood="hyper">🤪 Hyper</button>
+    <button class="mood-btn ripple" data-mood="chill">😌 Chill</button>
+    <button class="mood-btn ripple" data-mood="tired">😴 Tired</button>
+    <button class="mood-btn ripple" data-mood="creative">🎨 Creative</button>
   </div>
-  <div class="mood-result hidden" id="moodResult">
+
+  <div class="mood-result" id="moodResult" style="display:none">
     <div class="mr-emoji" id="mrEmoji"></div>
     <div class="mr-title" id="mrTitle"></div>
-    <p class="mr-text" id="mrText"></p>
-    <div class="mr-activities" id="mrActs"></div>
+    <p  class="mr-text"  id="mrText"></p>
+    <div class="mr-acts"  id="mrActs"></div>
   </div>
 </section>
 
 <!-- FOOTER -->
 <footer class="footer">
-  <div class="footer-emojis" id="footerEmojis"></div>
-  <div class="footer-name">🎪 Jiya Fun Zone</div>
+  <div class="footer-emojis">🎈 🌈 🎉 ⭐ 🦄 🎊 🍭 🎮 🏆 ✅ 🎨 🧠 🃏 ⚡ 🔨</div>
+  <div class="footer-brand">🎪 Jiya Fun Zone</div>
   <p>Made with 💖 for fun-loving tweens!</p>
 </footer>
 
 <!-- TOAST -->
-<div id="toast" class="toast"></div>
+<div class="toast" id="toast"></div>
+
+<!-- PARTICLE CANVAS -->
+<canvas id="particleCanvas" style="position:fixed;top:0;left:0;pointer-events:none;z-index:9998;opacity:0;transition:opacity .3s"></canvas>
 
 <script src="script.js"></script>
 </body>
