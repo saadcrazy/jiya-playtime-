@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Jiya Fun Zone 🎪</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-brand">🎪 Jiya<span>Fun</span>Zone</div>
+  <div class="nav-links" id="navLinks">
+    <a href="#home">🏠 Home</a>
+    <a href="#quote-zone">💬 Quotes</a>
+    <a href="#tasks">✅ Tasks</a>
+    <a href="#games">🎮 Games</a>
+    <a href="#scoreboard">🏆 Scores</a>
+    <a href="#mood">😊 Mood</a>
+  </div>
+  <button class="hamburger" id="ham">☰</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg-blobs">
+    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  </div>
+  <div class="floaties">
+    <span class="f f1">🎈</span><span class="f f2">⭐</span><span class="f f3">🎉</span>
+    <span class="f f4">🌈</span><span class="f f5">🦄</span><span class="f f6">🎊</span>
+    <span class="f f7">🍭</span><span class="f f8">🎨</span>
+  </div>
+  <div class="hero-content">
+    <div class="hero-chip">✨ Your Daily Dose of Fun!</div>
+    <h1>Welcome to<br><span class="wobble-text">Jiya Fun Zone!</span></h1>
+    <p>Play games · Crush daily tasks · Get inspired · Top the leaderboard 🚀</p>
+    <div class="hero-ctas">
+      <a href="#games" class="btn primary">Play Games 🎮</a>
+      <a href="#tasks" class="btn ghost">Daily Tasks 📋</a>
+    </div>
+    <div class="hero-counters">
+      <div class="hc"><span id="hcGames">5</span> Games</div>
+      <div class="hc-div"></div>
+      <div class="hc"><span id="hcTasks">8</span> Daily Tasks</div>
+      <div class="hc-div"></div>
+      <div class="hc"><span id="hcQuotes">50+</span> Quotes</div>
+    </div>
+  </div>
+  <div class="hero-wave"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80Z" fill="var(--bg)"/></svg></div>
+</section>
+
+<!-- QUOTES -->
+<section class="section" id="quote-zone">
+  <div class="sec-header">
+    <div class="sec-chip">💬 Quotes</div>
+    <h2>Quote of the Moment</h2>
+    <p>New spark every click ✨</p>
+  </div>
+  <div class="quote-cats">
+    <button class="cat active" data-cat="all">All ✨</button>
+    <button class="cat" data-cat="motivation">💪 Motivation</button>
+    <button class="cat" data-cat="funny">😂 Funny</button>
+    <button class="cat" data-cat="wisdom">🦉 Wisdom</button>
+    <button class="cat" data-cat="friendship">👯 Friends</button>
+  </div>
+  <div class="quote-card">
+    <div class="q-mark">"</div>
+    <p class="q-text" id="qText">Click New Quote to get started!</p>
+    <div class="q-author" id="qAuthor">— Jiya Fun Zone</div>
+    <div class="q-emoji" id="qEmoji">🌟</div>
+  </div>
+  <div class="quote-actions">
+    <button class="btn primary" id="newQBtn">New Quote 🔀</button>
+    <button class="btn soft" id="copyQBtn">Copy 📋</button>
+    <button class="btn soft" id="likeQBtn">❤️ <span id="likeCnt">0</span></button>
+    <button class="btn soft" id="shareQBtn">Share 🔗</button>
+  </div>
+</section>
+
+<!-- DAILY TASKS -->
+<section class="section tasks-section" id="tasks">
+  <div class="sec-header">
+    <div class="sec-chip">✅ Daily Tasks</div>
+    <h2>Today's Fun Challenges</h2>
+    <p>Complete tasks · Earn XP · Level up! 🌟</p>
+  </div>
+  <div class="xp-panel">
+    <div class="xp-top">
+      <span class="xp-name" id="xpName">Friend</span>
+      <span class="xp-level" id="xpLevel">⭐ Beginner</span>
+    </div>
+    <div class="xp-track"><div class="xp-fill" id="xpFill" style="width:0%"></div></div>
+    <div class="xp-nums"><span id="xpVal">0</span> / <span id="xpMax">100</span> XP</div>
+  </div>
+  <div class="tasks-grid" id="tasksGrid"></div>
+  <div class="tasks-foot">
+    <span id="tasksDate" class="tasks-date"></span>
+    <button class="btn soft" id="resetTasksBtn">🔄 Reset All</button>
+  </div>
+</section>
+
+<!-- GAMES -->
+<section class="section games-section" id="games">
+  <div class="sec-header">
+    <div class="sec-chip">🎮 Mini Games</div>
+    <h2>Pick a Game!</h2>
+    <p>Beat your high score every day 🏆</p>
+  </div>
+  <div class="game-tabs">
+    <button class="gtab active" data-g="memory">🃏 Memory</button>
+    <button class="gtab" data-g="whack">🔨 Whack!</button>
+    <button class="gtab" data-g="trivia">🧠 Trivia</button>
+    <button class="gtab" data-g="ttt">❌⭕ Tic Tac</button>
+    <button class="gtab" data-g="reaction">⚡ Reaction</button>
+  </div>
+
+  <!-- MEMORY -->
+  <div class="gpanel active" id="game-memory">
+    <div class="ghud">
+      <div class="gh">🃏 Pairs <span id="mPairs">0</span>/8</div>
+      <div class="gh">⏱ <span id="mTime">0</span>s</div>
+      <div class="gh">🔄 <span id="mMoves">0</span> moves</div>
+      <div class="gh">🏆 Best: <span id="mBest">—</span></div>
+    </div>
+    <div class="mem-grid" id="memGrid"></div>
+    <button class="btn primary" id="memStart">Start Memory 🃏</button>
+  </div>
+
+  <!-- WHACK A MOLE -->
+  <div class="gpanel" id="game-whack">
+    <div class="ghud">
+      <div class="gh">🎯 Score <span id="wScore">0</span></div>
+      <div class="gh">⏱ <span id="wTime">30</span>s</div>
+      <div class="gh">🔥 Combo <span id="wCombo">x1</span></div>
+      <div class="gh">🏆 Best: <span id="wBest">—</span></div>
+    </div>
+    <div class="mole-grid" id="moleGrid"></div>
+    <button class="btn primary" id="whackStart">Start Whacking! 🔨</button>
+  </div>
+
+  <!-- TRIVIA -->
+  <div class="gpanel" id="game-trivia">
+    <div class="ghud">
+      <div class="gh">Q <span id="tQ">0</span>/10</div>
+      <div class="gh">⭐ <span id="tScore">0</span></div>
+      <div class="gh">⏱ <span id="tTimer">15</span>s</div>
+      <div class="gh">🏆 Best: <span id="tBest">—</span></div>
+    </div>
+    <div class="trivia-prog-wrap"><div class="trivia-prog" id="triviaProg" style="width:0%"></div></div>
+    <div class="trivia-card" id="triviaCard">
+      <p class="tq-text" id="tqText">Press Start to begin the Quiz! 🧠</p>
+      <div class="tq-opts" id="tqOpts"></div>
+    </div>
+    <button class="btn primary" id="triviaStart">Start Quiz 🧠</button>
+  </div>
+
+  <!-- TIC TAC TOE -->
+  <div class="gpanel" id="game-ttt">
+    <div class="ttt-info">
+      <div class="ttt-p px">❌ You</div>
+      <div class="ttt-status" id="tttStatus">Your Turn!</div>
+      <div class="ttt-p po">⭕ Bot</div>
+    </div>
+    <div class="ttt-board" id="tttBoard"></div>
+    <div class="ttt-scores">
+      <span>❌ <b id="tttXW">0</b></span>
+      <span>🤝 <b id="tttD">0</b></span>
+      <span>⭕ <b id="tttOW">0</b></span>
+    </div>
+    <button class="btn primary" id="tttReset">New Game 🔄</button>
+  </div>
+
+  <!-- REACTION -->
+  <div class="gpanel" id="game-reaction">
+    <div class="ghud">
+      <div class="gh">Last: <b id="rLast">—</b></div>
+      <div class="gh">Best: <b id="rBest">—</b></div>
+      <div class="gh">Avg: <b id="rAvg">—</b></div>
+    </div>
+    <div class="reaction-box" id="reactionBox" style="background:var(--card)">
+      <div class="reaction-msg" id="rMsg">👆 Click START</div>
+      <div class="reaction-sub" id="rSub">Test your reaction speed!</div>
+    </div>
+    <button class="btn primary" id="rStart">Start ⚡</button>
+  </div>
+</section>
+
+<!-- SCOREBOARD -->
+<section class="section score-section" id="scoreboard">
+  <div class="sec-header">
+    <div class="sec-chip">🏆 Scoreboard</div>
+    <h2>Your Best Scores</h2>
+    <p>Saved locally on this device</p>
+  </div>
+  <div class="name-row">
+    <input id="pNameIn" placeholder="Your name..." maxlength="16"/>
+    <button class="btn primary" id="setNameBtn">Save Name 💾</button>
+  </div>
+  <div class="score-tabs">
+    <button class="stab active" data-sb="memory">🃏 Memory</button>
+    <button class="stab" data-sb="whack">🔨 Whack</button>
+    <button class="stab" data-sb="trivia">🧠 Trivia</button>
+    <button class="stab" data-sb="reaction">⚡ Reaction</button>
+  </div>
+  <div class="board" id="board"></div>
+  <button class="btn danger" id="clearScores">🗑️ Clear All Scores</button>
+</section>
+
+<!-- MOOD -->
+<section class="section mood-section" id="mood">
+  <div class="sec-header">
+    <div class="sec-chip">😊 Vibe Check</div>
+    <h2>How Are You Feeling?</h2>
+    <p>Pick your mood, get a matching vibe + activity!</p>
+  </div>
+  <div class="mood-grid">
+    <button class="mood" data-m="happy">😄 Happy</button>
+    <button class="mood" data-m="bored">😒 Bored</button>
+    <button class="mood" data-m="hyper">🤪 Hyper</button>
+    <button class="mood" data-m="chill">😌 Chill</button>
+    <button class="mood" data-m="tired">😴 Tired</button>
+    <button class="mood" data-m="creative">🎨 Creative</button>
+  </div>
+  <div class="mood-result hidden" id="moodResult">
+    <div class="mr-emoji" id="mrEmoji"></div>
+    <div class="mr-title" id="mrTitle"></div>
+    <p class="mr-text" id="mrText"></p>
+    <div class="mr-activities" id="mrActs"></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-emojis" id="footerEmojis"></div>
+  <div class="footer-name">🎪 Jiya Fun Zone</div>
+  <p>Made with 💖 for fun-loving tweens!</p>
+</footer>
+
+<!-- TOAST -->
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
